@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T04:38:34.519Z",
+  "generated": "2026-12-13T03:23:51.897Z",
   "source": "api.snooker.org",
   "season": "2026/27",
   "events": [
@@ -5409,9 +5409,9 @@
       "ConversionRate": 1,
       "PhotoURLs": "",
       "NumCompetitors": 128,
-      "NumUpcoming": 31,
+      "NumUpcoming": 0,
       "NumActive": 0,
-      "NumResults": 96,
+      "NumResults": 127,
       "Note": "",
       "CommonNote": "",
       "DefendingChampion": 21,
